@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Spidobot maintains Tickvana and Nuvenna: free, self-hosted issue tracking, service desk and team wiki. Both run with one PostgreSQL or MariaDB database and are set up entirely in the browser. Bugs and ideas go to the GitHub issues of each app.</Profile>
+  <Icon>https://raw.githubusercontent.com/Spidobot/Tickvana/main/apps/tickvana/web/public/icon-512.png</Icon>
+  <WebPage>https://github.com/Spidobot/unraid-templates</WebPage>
+</CommunityApplications>
